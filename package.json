@@ -1,0 +1,9 @@
+{
+  "name": "hitster-multiplayer-browser-game",
+  "private": true,
+  "devDependencies": {
+    "peer": "^1.0.2",
+    "peerjs": "^1.5.5",
+    "qrcode-generator": "^2.0.4"
+  }
+}

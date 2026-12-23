@@ -1,0 +1,8 @@
+node_modules/
+index.html
+src/songs.json
+src/catalog.json
+src/results.jsonl
+*.log
+test/*.png
+.env

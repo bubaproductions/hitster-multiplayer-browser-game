@@ -1,0 +1,323 @@
+1958;שושנה דמארי;Shoshana Damari;כלניות;Kalaniyot
+1967;שולי נתן;Shuli Natan;ירושלים של זהב;Yerushalayim Shel Zahav
+1967;יהורם גאון;Yehoram Gaon;בלדה לחובש;
+1970;אריק איינשטיין;Arik Einstein;אני ואתה;Ani Veata
+1971;אריק איינשטיין;Arik Einstein;סע לאט;Sa Leat
+1987;אריק איינשטיין;Arik Einstein;עוף גוזל;Uf Gozal
+1973;כוורת;Kaveret;יו יה;Yo Ya
+1973;כוורת;Kaveret;פה קבור הכלב;
+1974;כוורת;Kaveret;נתתי לה חיי;Natati La Chayai
+1977;שלמה ארצי;Shlomo Artzi;פתאום כשלא באת;
+1992;שלמה ארצי;Shlomo Artzi;ירח;Yareach
+1988;שלמה ארצי;Shlomo Artzi;תחת שמי ים התיכון;
+1974;שלום חנוך;Shalom Hanoch;אדם בתוך עצמו;
+1981;שלום חנוך;Shalom Hanoch;מחכים למשיח;
+1977;שלום חנוך;Shalom Hanoch;אגדה;
+1980;תיסלם;Tislam;לראות אותה היום;
+1982;בנזין;Benzin;יום שישי;Yom Shishi
+1983;בנזין;Benzin;עשרים וארבע שעות;
+1979;מתי כספי;Matti Caspi;ברית עולם;
+1974;מתי כספי;Matti Caspi;מקום לדאגה;
+1978;גלי עטרי;Gali Atari;הללויה;Hallelujah
+1978;יזהר כהן;Izhar Cohen;אבניבי;A-Ba-Ni-Bi
+1983;עפרה חזה;Ofra Haza;חי;Chai
+1984;עפרה חזה;Ofra Haza;אם ננעלו;Im Nin'alu
+1998;דנה אינטרנשיונל;Dana International;דיווה;Diva
+1975;צביקה פיק;Zvika Pick;מרי לו;Mary Lou
+1977;צביקה פיק;Zvika Pick;אין מקום אחר;
+1976;אריאל זילבר;Ariel Zilber;רוצי שמוליק;Rutzi Shmulik
+1982;אריאל זילבר;Ariel Zilber;הולך בטל;
+1984;יהודית רביץ;Yehudit Ravitz;באה מאהבה;
+1979;יהודית רביץ;Yehudit Ravitz;לקחת את ידי בידך;
+1980;ריטה;Rita;שביל הבריחה;
+1986;ריטה;Rita;ימי התום;
+1986;יהודה פוליקר;Yehuda Poliker;עיניים שלי;
+1988;יהודה פוליקר;Yehuda Poliker;חלון לים התיכון;
+1990;יהודה פוליקר;Yehuda Poliker;פחות אבל כואב;
+1985;משינה;Mashina;רכבת לילה לקהיר;
+1989;משינה;Mashina;אין מקום אחר;
+1987;משינה;Mashina;אז למה לי פוליטיקה עכשיו;
+1988;רמי פורטיס;Rami Fortis;חלליות;
+1990;ברי סחרוף;Berry Sakharof;כמה יוסי;Kama Yosi
+1993;ברי סחרוף;Berry Sakharof;סימנים של חולשה;
+1987;אתניקס;Ethnix;תותים;
+1991;אתניקס;Ethnix;כל החברים שלי;
+1991;זוהר ארגוב;Zohar Argov;בדד;
+1982;זוהר ארגוב;Zohar Argov;הפרח בגני;HaPerach BeGani
+1982;חיים משה;Haim Moshe;לינדה;Linda
+1983;בועז שרעבי;Boaz Sharabi;פמלה;Pamela
+1984;גידי גוב;Gidi Gov;אין עוד יום;
+1987;גידי גוב;Gidi Gov;שיר נבואה קוסמי עליז;
+1984;דני סנדרסון;Danny Sanderson;גל גל;
+1979;גזוז;Gazoz;רוני;Roni
+1976;פוגי;Poogy;נחמד;
+1981;חוה אלברשטיין;Chava Alberstein;לונדון;London
+1989;חוה אלברשטיין;Chava Alberstein;חד גדיא;Had Gadya
+1989;מזי כהן;Mazi Cohen;ברוש;
+1991;דנה ברגר;Dana Berger;עד הקצה;
+1992;אביב גפן;Aviv Geffen;עכשיו מעונן;
+1993;אביב גפן;Aviv Geffen;לבכות לך;
+1995;אביב גפן;Aviv Geffen;אור ירח;
+1993;זקני צפת;Ziknei Tzfat;עכשיו;
+1995;טיפקס;Teapacks;החיים שלך בלאפה;
+1996;טיפקס;Teapacks;עלה עלה;
+1995;אייל גולן;Eyal Golan;בלעדייך;
+2003;אייל גולן;Eyal Golan;צליל מיתר;
+2011;אייל גולן;Eyal Golan;יפה שלי;
+1996;שרית חדד;Sarit Hadad;ניצוץ החיים;
+1997;שרית חדד;Sarit Hadad;לב חופשי;
+2002;שרית חדד;Sarit Hadad;להדליק נר;
+2002;שרית חדד;Sarit Hadad;אתה תותח;
+1996;מוניקה סקס;Monica Sex;על הרצפה;
+1996;היהודים;HaYehudim;קח אותי;
+1997;היהודים;HaYehudim;אהבה קשה;
+1997;עברי לידר;Ivri Lider;לאונרדו;Leonardo
+2002;עברי לידר;Ivri Lider;ג'סי;Jesse
+2008;עברי לידר;Ivri Lider;לאהוב אותך;
+1998;אהוד בנאי;Ehud Banai;עגל הזהב;
+1989;אהוד בנאי;Ehud Banai;עיר מקלט;Ir Miklat
+1996;אהוד בנאי;Ehud Banai;מהרי נא;
+1987;אהוד בנאי;Ehud Banai;היום;
+1999;הדג נחש;Hadag Nahash;שלום סלאם;
+2004;הדג נחש;Hadag Nahash;שירת הסטיקר;Shirat Hasticker
+2003;הדג נחש;Hadag Nahash;גבי ודבי;
+2006;הדג נחש;Hadag Nahash;הנה אני בא;
+2001;סאבלימינל והצל;Subliminal;התקווה;
+2001;משינה;Mashina;להתראות נעורים;
+2000;כנסיית השכל;Knesiyat Hasechel;דרכנו;
+1998;כנסיית השכל;Knesiyat Hasechel;ימים של תום;
+2002;שלומי שבת;Shlomi Shabat;אבא;
+2004;שלומי שבן;Shlomi Shaban;אריק;
+1999;רמי קלינשטיין;Rami Kleinstein;מתנות קטנות;
+1987;רמי קלינשטיין;Rami Kleinstein;על הגשר הישן;
+2001;מירי מסיקה;Miri Mesika;מחכה לך;
+2005;מירי מסיקה;Miri Mesika;נובמבר;
+2004;נינט טייב;Ninet Tayeb;ים של דמעות;Yam Shel Dmaot
+2006;נינט טייב;Ninet Tayeb;יחפה;
+2003;עידן רייכל;Idan Raichel;בואי;Bo'ee
+2005;עידן רייכל;Idan Raichel;ממעמקים;Mi'Ma'amakim
+2008;עידן רייכל;Idan Raichel;שאריות של החיים;
+2004;שוטי הנבואה;Shotei HaNevuah;קול גלגל;Kol Galgal
+2003;מוש בן ארי;Mosh Ben Ari;סלאם;Salam
+2006;מוש בן ארי;Mosh Ben Ari;ואיך שלא;
+2007;בועז מעודה;Boaz Mauda;פנתר;
+2009;נועה ומירה עוואד;Noa;עינייך;There Must Be Another Way
+2007;טיפקס;Teapacks;פוש דה באטן;Push The Button
+2009;קרן פלס;Keren Peles;אם אלה החיים;
+2006;קרן פלס;Keren Peles;ריקוד השכונה;
+2008;אסף אבידן;Asaf Avidan;Reckoning Song;One Day
+2009;בית הבובות;Beit HaBubot;עוף;
+2010;חנן בן ארי;Hanan Ben Ari;ויקיפדיה;
+2018;חנן בן ארי;Hanan Ben Ari;חלום כמוס;
+2010;עומר אדם;Omer Adam;נמס ממך;
+2012;עומר אדם;Omer Adam;מהפכה של שמחה;
+2013;עומר אדם;Omer Adam;יפה כמו ירח;
+2015;עומר אדם;Omer Adam;תל אביב;Tel Aviv
+2016;עומר אדם;Omer Adam;שני משוגעים;
+2017;עומר אדם;Omer Adam;מודה אני;
+2013;משה פרץ;Moshe Peretz;אש;
+2012;דודו אהרון;Dudu Aharon;חולה עלייך;
+2011;קובי פרץ;Kobi Peretz;בלבלי אותו;
+2012;ליאור נרקיס;Lior Narkis;אנחנו לא נפסיק לשיר;
+2015;ליאור נרקיס;Lior Narkis;מהפכה;
+2014;שלומי שבת;Shlomi Shabat;לא מוותרים;
+2015;פאר טסי;Peer Tasi;דרך השלום;
+2014;אליעד נחום;Eliad;שתהיי שלי;
+2014;אליעד;Eliad;ילדים של אבא;
+2015;נדב גדג';Nadav Guedj;Golden Boy;
+2016;חובי סטאר;Hovi Star;Made of Stars;
+2017;אימרי זיו;IMRI;I Feel Alive;
+2018;נטע ברזילי;Netta;Toy;
+2019;קובי מרימי;Kobi Marimi;Home;
+2020;עדן אלנה;Eden Alene;Feker Libi;
+2021;עדן אלנה;Eden Alene;Set Me Free;
+2022;מיכאל בן דוד;Michael Ben David;I.M;
+2023;נועה קירל;Noa Kirel;Unicorn;
+2024;עדן גולן;Eden Golan;Hurricane;
+2025;יובל רפאל;Yuval Raphael;New Day Will Rise;
+2015;סטטיק ובן אל תבורי;Static;ברבי;Barbie
+2016;סטטיק ובן אל תבורי;Static;סלסולים;Silsulim
+2017;סטטיק ובן אל תבורי;Static;טודו בום;Tudo Bom
+2017;סטטיק ובן אל תבורי;Static;זהב;
+2016;עדן בן זקן;Eden Ben Zaken;מלכת השושנים;
+2014;עדן בן זקן;Eden Ben Zaken;מתי תבוא;
+2016;ישי ריבו;Ishay Ribo;לב שלי;
+2019;ישי ריבו;Ishay Ribo;סיבת הסיבות;
+2016;נתן גושן;Nathan Goshen;תתארו לכם;
+2015;נתן גושן;Nathan Goshen;מה אם נתנשק;
+2016;עידן עמדי;Idan Amedi;כאב של לוחמים;
+2017;טונה;Tuna;גם זה יעבור;
+2017;רביד פלוטניק;Ravid Plotnik;כל הזמן הזה;
+2019;נועה קירל;Noa Kirel;פאוץ';Pouch
+2018;נועה קירל;Noa Kirel;צריך אחת כמוך;
+2018;אנה זק;Anna Zak;מי אמר;
+2019;שחר סאול;Shahar Saul;אבסורד;
+2019;עומר אדם;Omer Adam;כפיים;
+2020;נס וסטילה;Ness & Stilla;טוק טוק;
+2021;נס וסטילה;Ness & Stilla;מטאטא;
+2020;עדן חסון;Eden Hason;שקיעות;
+2021;עדן חסון;Eden Hason;מסיבה;
+2018;אושר כהן;Osher Cohen;מנגן ושר;
+2022;אושר כהן;Osher Cohen;מחכה;
+2020;נועם בתן;Noam Bettan;מדמואזל;
+2021;מרגי;Mergui;מלאך;
+2022;אגם בוחבוט;Agam Buhbut;יא חביבי;
+2019;יסמין מועלם;Jasmin Moallem;מסיבה;
+2022;נונו;Nunu;אהבה חדשה;
+2023;עומר אדם;Omer Adam;Kulam;
+2023;אודיה;Odeya;פצצה;
+2022;אודיה;Odeya;לב שלי;
+2023;ששון שאולוב;Sasson Shaulov;חלומות;
+2021;רן דנקר;Ran Danker;אני אש;
+2009;רן דנקר ועילי בוטנר;Ran Danker;כשאתה איתי;
+2011;עילי בוטנר;Ilai Botner;שיר אהבה;
+2011;שלמה גרוניך;Shlomo Gronich;שירים;
+2003;זהבה בן;Zehava Ben;טיפת מזל;Tipat Mazal
+1999;עדן;Eden;יום הולדת;Happy Birthday
+1993;שרון חזיז;Sharon Haziz;יש בי אהבה;
+1993;דודו טסה;Dudu Tassa;בסוף מתרגלים להכל;
+2000;דודו טסה;Dudu Tassa;איזה יום;
+1998;יובל בנאי;Yuval Banai;רק אתמול;
+1995;רוקפור;Rockfour;אופוריה;
+1997;מאיר בנאי;Meir Banai;שער הרחמים;
+1984;מאיר בנאי;Meir Banai;בגללך;
+1986;נורית גלרון;Nurit Galron;אחרינו המבול;
+1980;יגאל בשן;Yigal Bashan;יש לי ציפור קטנה בלב;
+1973;אילנית;Ilanit;אי שם;Ey Sham
+1969;להקת הנח"ל;Nahal;שיר לשלום;Shir LaShalom
+1985;יזהר כהן;Izhar Cohen;עולה עולה;Ole Ole
+1987;הבטלנים;Lazy Bums;שיר הבטלנים;Shir Habatlanim
+1991;דפנה ארמוני;Duo Datz;כאן;Kan
+1976;עוזי חיטמן;Uzi Hitman;נולדתי לשלום;
+1978;יוני רכטר;Yoni Rechter;עטור מצחך;
+1964;אריק איינשטיין;Arik Einstein;אמרו לו;
+1969;אריק איינשטיין;Arik Einstein;פראג;
+1973;אריק איינשטיין;Arik Einstein;אדון שוקו;
+1976;אריק איינשטיין;Arik Einstein;שיר השיירה;
+1979;אריק איינשטיין;Arik Einstein;יושב על הגדר;
+1977;אריק איינשטיין;Arik Einstein;אוהב להיות בבית;
+1986;אריק איינשטיין;Arik Einstein;אני אוהב לישון;
+1973;כוורת;Kaveret;שיר המכולת;
+1973;כוורת;Kaveret;המגפיים של ברוך;
+1974;כוורת;Kaveret;גוליית;
+1970;שלמה ארצי;Shlomo Artzi;אני שר;
+1978;שלמה ארצי;Shlomo Artzi;גבר הולך לאיבוד;
+1983;שלמה ארצי;Shlomo Artzi;תרקוד;
+1997;שלמה ארצי;Shlomo Artzi;שניים;
+1984;שלמה ארצי;Shlomo Artzi;לילה לא שקט;
+1981;שלום חנוך;Shalom Hanoch;הולך נגד הרוח;
+1981;שלום חנוך;Shalom Hanoch;כיצד הפכה פצצת אטום;
+1975;אריאל זילבר;Ariel Zilber;שוב לא אני;
+1984;אריאל זילבר;Ariel Zilber;יש לי יש לך;
+1979;תיסלם;Tislam;ויולט;
+1981;תיסלם;Tislam;פרצופים;
+1982;בנזין;Benzin;חופשי זה לגמרי לבד;
+1983;בנזין;Benzin;שברירים;
+1985;משינה;Mashina;אופטיקאי מדופלם;
+1987;משינה;Mashina;נגעה בשמיים;
+1993;משינה;Mashina;ריקוד המכונה;
+1989;משינה;Mashina;הכוכבים דולקים על אש קטנה;
+1995;משינה;Mashina;אחכה לך בשדות;
+1976;צביקה פיק;Zvika Pick;נוסטלגיה;
+1981;צביקה פיק;Zvika Pick;אהבה בסוף הקיץ;
+1972;צביקה פיק;Zvika Pick;אני אוהב אותך לאה;
+1977;גלי עטרי;Gali Atari;זה הזמן;
+1986;גלי עטרי;Gali Atari;אמצע ספטמבר;
+1979;עפרה חזה;Ofra Haza;שיר הפרחה;Shir HaFreha
+1983;עפרה חזה;Ofra Haza;שיר אהבה;
+1988;עפרה חזה;Ofra Haza;Galbi;
+1993;דנה אינטרנשיונל;Dana International;סעידה סולטאנה;Saida Sultana
+1982;יהודית רביץ;Yehudit Ravitz;סליחות;
+1987;יהודית רביץ;Yehudit Ravitz;שבועה;
+1988;ריטה;Rita;בוא;
+1994;ריטה;Rita;מחכה;
+1984;יהודה פוליקר;Yehuda Poliker;יום שישי;
+1992;יהודה פוליקר;Yehuda Poliker;פרח;
+1995;יהודה פוליקר;Yehuda Poliker;שיר אחרי מלחמה;
+1993;ברי סחרוף;Berry Sakharof;עבדים;
+1995;ברי סחרוף;Berry Sakharof;חלומות של אחרים;
+1988;רמי פורטיס;Rami Fortis;נעליים;
+1989;אתניקס;Ethnix;מסלה;
+1993;אתניקס;Ethnix;קטורנה מסלה;
+1996;אתניקס;Ethnix;תרקדי;
+1987;זוהר ארגוב;Zohar Argov;אלינור;Elinor
+1981;זוהר ארגוב;Zohar Argov;אלינור;
+1981;זוהר ארגוב;Zohar Argov;בדד;
+1983;חיים משה;Haim Moshe;את תלכי בשדות;
+1984;בועז שרעבי;Boaz Sharabi;אם יש גן עדן;
+1980;גידי גוב;Gidi Gov;שיר הנאה;
+1993;גידי גוב;Gidi Gov;ארץ ישראל יפה;
+1978;גזוז;Gazoz;תשע בכיכר;
+1971;חוה אלברשטיין;Chava Alberstein;פרח הלילך;
+1975;חוה אלברשטיין;Chava Alberstein;כמו צמח בר;
+1985;נורית גלרון;Nurit Galron;צריך לצאת מזה;
+1994;אביב גפן;Aviv Geffen;האם להיות בך מאוהב;
+1997;אביב גפן;Aviv Geffen;שיר תקווה;
+1995;טיפקס;Teapacks;יושב בבית קפה;
+2003;טיפקס;Teapacks;היה לנו טוב;
+1998;אייל גולן;Eyal Golan;חלומות;
+2000;שרית חדד;Sarit Hadad;כשהלב בוכה;Kshehalev Boche
+1999;שרית חדד;Sarit Hadad;אני לא סינדרלה;
+2005;שרית חדד;Sarit Hadad;חגיגה;
+1997;מוניקה סקס;Monica Sex;פצעים ונשיקות;
+2001;היהודים;HaYehudim;מחשבות;
+2000;עברי לידר;Ivri Lider;יותר טוב כלום;
+2005;עברי לידר;Ivri Lider;זכיתי לאהוב;
+2002;הדג נחש;Hadag Nahash;לא פראיירים;
+2003;הדג נחש;Hadag Nahash;מדינת מרפסת;
+2006;מירי מסיקה;Miri Mesika;שמלה;
+2003;שלומי שבת;Shlomi Shabat;לאהוב;
+1996;רמי קלינשטיין;Rami Kleinstein;תפוחים ותמרים;
+2002;עידן רייכל;Idan Raichel;אם תלך;
+2008;עידן רייכל;Idan Raichel;בין קירות ביתי;
+2013;עידן רייכל;Idan Raichel;רגע לפני;
+2006;קרן פלס;Keren Peles;עוברת דירה;
+2004;שוטי הנבואה;Shotei HaNevuah;משמעות;
+2002;שוטי הנבואה;Shotei HaNevuah;ערב ראש השנה;
+1993;זקני צפת;Ziknei Tzfat;בוא לריקודים;
+1999;סינרגיה;Synergia;אין לי מקום;
+2001;שלום חנוך;Shalom Hanoch;מציאות;
+2005;בועז בנאי;Boaz Banai;געגועים;
+2004;משה פרץ;Moshe Peretz;בא לי;
+2007;משה פרץ;Moshe Peretz;אלייך;
+2009;דודו אהרון;Dudu Aharon;שקט;
+2011;עומר אדם;Omer Adam;יום ולילה;
+2015;עומר אדם;Omer Adam;אחרי כל השנים;
+2018;עומר אדם;Omer Adam;שמש;
+2020;עומר אדם;Omer Adam;מבינה אותי;
+2016;אייל גולן;Eyal Golan;מלכת אסתר;
+2014;משה פרץ;Moshe Peretz;חולם;
+2012;פאר טסי;Peer Tasi;משתגע מגעגוע;
+2014;דודו אהרון;Dudu Aharon;את לי לילה;
+2017;עדן בן זקן;Eden Ben Zaken;כולם באילת;
+2019;עדן בן זקן;Eden Ben Zaken;ליבי ליבי;
+2016;סטטיק ובן אל תבורי;Static;כביש החוף;
+2018;סטטיק ובן אל תבורי;Static;נמסטה;
+2019;סטטיק ובן אל תבורי;Static;יאסו;
+2018;חנן בן ארי;Hanan Ben Ari;אמן על הילדים;
+2019;חנן בן ארי;Hanan Ben Ari;מי שמאמין לא מפחד;
+2019;ישי ריבו;Ishay Ribo;סדר העבודה;
+2015;ישי ריבו;Ishay Ribo;תוכו רצוף אהבה;
+2020;ישי ריבו;Ishay Ribo;כתר מלוכה;
+2019;רביד פלוטניק;Ravid Plotnik;אין לי מזל;
+2014;טונה;Tuna;סהרה;
+2021;נועה קירל;Noa Kirel;פנתרה;
+2020;נועה קירל;Noa Kirel;מיליון דולר;
+2021;עדן חסון;Eden Hason;אם תרצי;
+2023;עדן חסון;Eden Hason;שמישהו יעצור אותי;
+2020;אגם בוחבוט;Agam Buhbut;פרפרים;
+2023;אושר כהן;Osher Cohen;מלאך שלי;
+2023;בן צור;Ben Tzur;תחזור;
+2024;עומר אדם;Omer Adam;דרך השלום;
+2022;עדן חסון;Eden Hason;להשתגע;
+2021;יובל דיין;Yuval Dayan;אהבה גדולה;
+2015;עידן רפאל חביב;Idan Rafael Haviv;עמוק בטל;
+2012;אריק ברמן;Arik Berman;בואי;
+2010;ישי לוי;Ishay Levi;עד סוף העולם;
+2013;שלומי שבת;Shlomi Shabat;אבא;
+2016;דודו טסה;Dudu Tassa;בסוף היום;
+2022;רביב כנר;Raviv Kaner;בית קפה;
+2021;אליעד נחום;Eliad;עד שתחזרי;
+2018;עידן עמדי;Idan Amedi;חלק מהזמן;
+2017;אמיר דדון;Amir Dadon;אור גדול;
+2013;אמיר דדון;Amir Dadon;לפני שיגמר;
