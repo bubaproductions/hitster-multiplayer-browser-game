@@ -4,17 +4,23 @@ A music timeline party game played on each player's phone, with Israeli and Engl
 One phone opens a room and runs the game; the others join by link or QR code (PeerJS, no game server).
 Songs play as Apple's 30-second previews.
 
-## Status
+## Play
 
-Work in progress. The game code is in place and was tested with placeholder songs.
-The real song database is not built yet: the artist IDs are collected (`src/ids.json`),
-and the catalog download, song matching and release-year review remain.
+https://bubaproductions.github.io/hitster-multiplayer-browser-game/ (once GitHub Pages is enabled for `main`, `/`).
 
-## Layout
+One person taps **Create a game** and shares the room link or QR code. That phone runs the game, so keep it open.
 
-- `src/game.js`, `src/style.css`: the game
-- `src/israel.txt`, `src/english.txt`: the song list (`year;artist;latin name;title` and `year;artist;title`)
-- `src/catalog.py`: downloads each artist's catalog from the iTunes API (`catalog.json`)
-- `src/verify.py`: an earlier, slower per-song checker
-- `src/build.py`: bundles everything into `index.html`; needs `src/songs.json`, which nothing generates yet
-- `test/e2e.js`: three-phone Playwright test (needs Playwright installed)
+## Songs
+
+762 Israeli and international songs (`src/songs.json`). Years are a mix of hand-entered values and Apple's release dates,
+so a few may be wrong. To fix one, edit `src/israel.txt` or `src/english.txt` and rebuild.
+
+## Rebuild
+
+    npm install
+    cd src
+    python3 catalog.py   # downloads Apple's catalog; slow the first time
+    python3 match.py     # writes songs.json
+    python3 build.py     # writes ../index.html
+
+`node test/e2e.js` runs a three-phone test (needs Playwright installed). `src/verify.py` is an older, unused checker.

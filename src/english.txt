@@ -15,7 +15,7 @@
 1964;The Animals;The House of the Rising Sun
 1965;The Rolling Stones;(I Can't Get No) Satisfaction
 1965;The Beatles;Help!
-1965;The Temptations;My Girl
+1964;The Temptations;My Girl
 1966;The Monkees;I'm a Believer
 1966;The Beach Boys;Good Vibrations
 1967;The Doors;Light My Fire
@@ -32,7 +32,7 @@
 1971;Led Zeppelin;Stairway to Heaven
 1972;Elton John;Rocket Man
 1972;Stevie Wonder;Superstition
-1973;Elton John;Crocodile Rock
+1972;Elton John;Crocodile Rock
 1973;Pink Floyd;Money
 1974;ABBA;Waterloo
 1974;Carl Douglas;Kung Fu Fighting
@@ -41,7 +41,7 @@
 1976;ABBA;Dancing Queen
 1976;Eagles;Hotel California
 1977;Bee Gees;Stayin' Alive
-1977;Fleetwood Mac;Go Your Own Way
+1976;Fleetwood Mac;Go Your Own Way
 1977;Queen;We Will Rock You
 1978;Village People;Y.M.C.A.
 1978;Gloria Gaynor;I Will Survive
@@ -106,7 +106,7 @@
 1998;Cher;Believe
 1998;Lou Bega;Mambo No. 5
 1999;Christina Aguilera;Genie in a Bottle
-1999;Eiffel 65;Blue (Da Ba Dee)
+1998;Eiffel 65;Blue (Da Ba Dee)
 1999;Santana;Smooth
 2000;Britney Spears;Oops!... I Did It Again
 2000;*NSYNC;Bye Bye Bye
@@ -122,7 +122,7 @@
 2003;The White Stripes;Seven Nation Army
 2004;The Killers;Mr. Brightside
 2004;Usher;Yeah!
-2004;Maroon 5;She Will Be Loved
+2002;Maroon 5;She Will Be Loved
 2005;Gorillaz;Feel Good Inc.
 2005;James Blunt;You're Beautiful
 2005;Coldplay;Fix You
@@ -140,10 +140,10 @@
 2009;Jason Derulo;Whatcha Say
 2010;Katy Perry;Firework
 2010;Bruno Mars;Just the Way You Are
-2011;Adele;Rolling in the Deep
+2010;Adele;Rolling in the Deep
 2011;LMFAO;Party Rock Anthem
 2011;Gotye;Somebody That I Used to Know
-2012;Carly Rae Jepsen;Call Me Maybe
+2011;Carly Rae Jepsen;Call Me Maybe
 2012;PSY;Gangnam Style
 2012;Taylor Swift;We Are Never Ever Getting Back Together
 2013;Pharrell Williams;Happy
@@ -167,12 +167,12 @@
 2019;Billie Eilish;bad guy
 2019;The Weeknd;Blinding Lights
 2019;Tones and I;Dance Monkey
-2020;Dua Lipa;Don't Start Now
-2020;Harry Styles;Watermelon Sugar
+2019;Dua Lipa;Don't Start Now
+2019;Harry Styles;Watermelon Sugar
 2020;BTS;Dynamite
 2021;Olivia Rodrigo;drivers license
 2021;The Kid LAROI;Stay
-2021;Måneskin;Beggin'
+2017;Måneskin;Beggin'
 2022;Harry Styles;As It Was
 2022;Lizzo;About Damn Time
 2022;Rema;Calm Down
@@ -216,7 +216,7 @@
 1965;The Byrds;Mr. Tambourine Man
 1965;James Brown;I Got You (I Feel Good)
 1966;The Rolling Stones;Paint It, Black
-1966;The Mamas & The Papas;California Dreamin'
+1965;The Mamas & The Papas;California Dreamin'
 1966;Nancy Sinatra;These Boots Are Made for Walkin'
 1966;The Troggs;Wild Thing
 1966;Four Tops;Reach Out I'll Be There
@@ -290,7 +290,7 @@
 1981;Kim Carnes;Bette Davis Eyes
 1981;Phil Collins;In the Air Tonight
 1981;Diana Ross;Endless Love
-1982;Joan Jett & The Blackhearts;I Love Rock 'N Roll
+1981;Joan Jett & The Blackhearts;I Love Rock 'N Roll
 1982;Dexys Midnight Runners;Come On Eileen
 1982;Culture Club;Do You Really Want to Hurt Me
 1982;The Clash;Should I Stay or Should I Go
@@ -298,7 +298,7 @@
 1983;Eurythmics;Sweet Dreams (Are Made of This)
 1983;Bonnie Tyler;Total Eclipse of the Heart
 1983;Michael Sembello;Maniac
-1983;Men At Work;Down Under
+1981;Men At Work;Down Under
 1983;Lionel Richie;All Night Long (All Night)
 1983;Billy Joel;Uptown Girl
 1983;Culture Club;Karma Chameleon
@@ -311,7 +311,7 @@
 1984;Modern Talking;You're My Heart, You're My Soul
 1985;Dire Straits;Money for Nothing
 1985;Simple Minds;Don't You (Forget About Me)
-1985;Wham!;Last Christmas
+1984;Wham!;Last Christmas
 1985;Kate Bush;Running Up That Hill
 1986;Peter Gabriel;Sledgehammer
 1986;Berlin;Take My Breath Away
@@ -323,9 +323,9 @@
 1987;Michael Jackson;Bad
 1987;George Michael;Faith
 1987;Belinda Carlisle;Heaven Is a Place On Earth
-1988;Guns N' Roses;Paradise City
+1987;Guns N' Roses;Paradise City
 1988;The Bangles;Eternal Flame
-1988;Kylie Minogue;I Should Be So Lucky
+1987;Kylie Minogue;I Should Be So Lucky
 1989;The B-52's;Love Shack
 1989;Billy Joel;We Didn't Start the Fire
 1989;Soul II Soul;Back to Life
@@ -347,13 +347,13 @@
 1993;Aerosmith;Cryin'
 1994;Ace of Base;Don't Turn Around
 1994;Bon Jovi;Always
-1994;Corona;The Rhythm of the Night
+1993;Corona;The Rhythm of the Night
 1994;Elton John;Can You Feel the Love Tonight
 1994;Green Day;Basket Case
-1995;Seal;Kiss from a Rose
+1994;Seal;Kiss from a Rose
 1995;Michael Jackson;You Are Not Alone
-1995;Scatman John;Scatman
-1995;TLC;Waterfalls
+1994;Scatman John;Scatman
+1994;TLC;Waterfalls
 1996;Oasis;Don't Look Back In Anger
 1996;Fugees;Killing Me Softly With His Song
 1996;Backstreet Boys;Quit Playing Games (With My Heart)
@@ -374,14 +374,14 @@
 1999;Smash Mouth;All Star
 1999;TLC;No Scrubs
 1999;Red Hot Chili Peppers;Californication
-1999;Shania Twain;Man! I Feel Like a Woman!
+1997;Shania Twain;Man! I Feel Like a Woman!
 2000;Robbie Williams;Rock DJ
 2000;Madonna;Music
 2000;Eminem;The Real Slim Shady
 2000;Coldplay;Yellow
 2000;Linkin Park;In the End
 2000;Outkast;Ms. Jackson
-2001;Nelly Furtado;I'm Like a Bird
+2000;Nelly Furtado;I'm Like a Bird
 2001;Enrique Iglesias;Hero
 2001;Britney Spears;I'm a Slave 4 U
 2001;Alicia Keys;Fallin'
@@ -394,13 +394,13 @@
 2003;Evanescence;Bring Me to Life
 2003;Black Eyed Peas;Where Is The Love?
 2003;50 Cent;In da Club
-2003;Sean Paul;Get Busy
+2002;Sean Paul;Get Busy
 2004;Green Day;Boulevard of Broken Dreams
 2004;Franz Ferdinand;Take Me Out
 2004;Kelly Clarkson;Since U Been Gone
-2004;O-Zone;Dragostea Din Tei
+2003;O-Zone;Dragostea Din Tei
 2004;Gwen Stefani;What You Waiting For?
-2005;Gwen Stefani;Hollaback Girl
+2004;Gwen Stefani;Hollaback Girl
 2005;Madonna;Hung Up
 2005;The Pussycat Dolls;Don't Cha
 2005;Daniel Powter;Bad Day
@@ -411,7 +411,7 @@
 2006;Beyoncé;Irreplaceable
 2007;Mark Ronson;Valerie
 2007;Leona Lewis;Bleeding Love
-2007;Plain White T's;Hey There Delilah
+2006;Plain White T's;Hey There Delilah
 2007;Kanye West;Stronger
 2007;Avril Lavigne;Girlfriend
 2008;Beyoncé;Single Ladies
@@ -428,10 +428,10 @@
 2010;Bruno Mars;Grenade
 2011;Adele;Someone Like You
 2011;Maroon 5;Moves Like Jagger
-2011;Foster The People;Pumped Up Kicks
+2010;Foster The People;Pumped Up Kicks
 2011;Rihanna;We Found Love
-2012;fun.;We Are Young
-2012;One Direction;What Makes You Beautiful
+2011;fun.;We Are Young
+2011;One Direction;What Makes You Beautiful
 2012;Rihanna;Diamonds
 2012;The Lumineers;Ho Hey
 2012;Imagine Dragons;Radioactive
@@ -439,7 +439,7 @@
 2013;Miley Cyrus;Wrecking Ball
 2013;Katy Perry;Roar
 2013;Robin Thicke;Blurred Lines
-2013;Passenger;Let Her Go
+2012;Passenger;Let Her Go
 2013;Imagine Dragons;Demons
 2014;Meghan Trainor;All About That Bass
 2014;Sam Smith;Stay With Me
@@ -463,7 +463,7 @@
 2019;Lewis Capaldi;Someone You Loved
 2019;Lil Nas X;Old Town Road
 2019;Shawn Mendes;Señorita
-2019;Lizzo;Truth Hurts
+2017;Lizzo;Truth Hurts
 2020;Cardi B;WAP
 2020;Ava Max;Kings & Queens
 2020;Master KG;Jerusalema
@@ -474,7 +474,7 @@
 2021;Elton John;Cold Heart
 2022;Sam Smith;Unholy
 2022;Taylor Swift;Anti-Hero
-2023;Taylor Swift;Cruel Summer
+2019;Taylor Swift;Cruel Summer
 2023;Billie Eilish;What Was I Made For?
 2023;Olivia Rodrigo;vampire
 2024;Billie Eilish;BIRDS OF A FEATHER

@@ -8,7 +8,7 @@ const {PeerServer}=require('peer');
  const errs=[];
  const phone=async(name,lang)=>{const c=await br.newContext({...devices['iPhone 13'],defaultBrowserType:undefined});
    await c.addInitScript(l=>{window.PEER_OPTS={host:'127.0.0.1',port:9000,path:'/p',secure:false,config:{iceServers:[]}};localStorage.setItem('h_lang',l)},lang);
-   await c.route('https://audio.test/**',r=>r.fulfill({body:wav,contentType:'audio/wav'}));
+   await c.route('https://audio-ssl.itunes.apple.com/**',r=>r.fulfill({body:wav,contentType:'audio/wav'}));
    const p=await c.newPage();p.on('pageerror',e=>errs.push(name+': '+e.message));p.on('dialog',d=>d.accept());return p};
  const H=await phone('Dad','en'),A=await phone('Noa','he'),B=await phone('Ben','en');
  await H.goto('http://localhost:8123/');await H.fill('#name','Dad');await H.click('[data-act=create]');
